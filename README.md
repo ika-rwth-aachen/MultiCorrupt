@@ -116,7 +116,8 @@
 *Note: Right click and click on `Open Image in new tab` to enlarge an animation*
 
 ## News
-- [14.05.2026] Our related work **Query2Uncertainty** has been accpeted to CVPR 2026 and is available [here](https://tillbeemelmanns.github.io/query2uncertainty/)
+- [12.12.2026] **Query2Uncertainty** (CVPR 2026): first code and checkpoints are released on [Github](https://github.com/TillBeemelmanns/query2uncertainty). MultiCorrupt is the corruption benchmark for its distribution-shift experiments
+- [14.05.2026] Our related work **Query2Uncertainty** has been accepted to CVPR 2026 and is available [here](https://tillbeemelmanns.github.io/query2uncertainty/)
 - [11.04.2025] **v0.0.10** Added model [MoME](https://github.com/konyul/MoME) to benchmark
 - [13.03.2025] Our related work **OCCUQ** has been accepted to ICRA and is available on [Github](https://github.com/ika-rwth-aachen/OCCUQ)
 - [21.02.2025] [**Download Link**](https://huggingface.co/datasets/TillBeemelmanns/MultiCorrupt) is available
